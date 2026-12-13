@@ -22,8 +22,10 @@
     body {
       min-height: 100vh;
       margin: 0;
-      display: grid;
-      place-items: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
       padding: 28px 20px;
     }
 
@@ -107,6 +109,23 @@
       font-size: 0.85rem;
     }
 
+    .developer-credit {
+      margin: 14px 0 0;
+      color: #8a8e85;
+      font-size: 0.72rem;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .developer-credit a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .developer-credit a:hover {
+      text-decoration: underline;
+    }
+
     @media (max-width: 420px) {
       main { padding: 36px 24px 30px; }
     }
@@ -134,5 +153,8 @@
     </a>
     <p class="handle">@cesme_nabiz_35</p>
   </main>
+  <p class="developer-credit">
+    Bu site <a href="https://yildizagency.com/" target="_blank" rel="noopener noreferrer">Yıldız Yazılım ve Kreatif Ajansı</a> tarafından geliştirilecektir.
+  </p>
 </body>
 </html>
